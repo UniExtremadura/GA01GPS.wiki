@@ -1,4 +1,5 @@
 **Acuerdos de trabajo:**
+
 Comunicación
 1. Canal síncrono: (llamada/videollamada). Canal asíncrono: whatsapp para lo cotidiano; GitHub para lo técnico.
 
