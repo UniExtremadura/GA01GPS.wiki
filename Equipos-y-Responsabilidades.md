@@ -1,7 +1,7 @@
 El equipo de Subsonic Festival está formado por los siguientes integrantes:
 
 | Integrante | Rol | Responsabilidad principal |
-
+| :--- | :--- | :--- |
 | Javi López | Product Owner | Visión del producto, valor, stakeholders, alcance, prioridades y criterios de aceptación. |
 | Alfonso Guillén | Scrum Master | Organización del proceso de trabajo, reuniones, impedimentos, acuerdos y trazabilidad. |
 | Manuel Lorenzo | Tech Lead | Coherencia técnica, descomposición, dependencias, restricciones y riesgos técnicos. |
