@@ -12,13 +12,13 @@ Las dependencias permiten identificar qué funcionalidades necesitan de otras pa
 
 - US-006 — Adquisición simulada de entradas depende de US-002 — Inicio y cierre de sesión y US-005 — Consulta de entradas disponibles.
 - US-007 — Consulta de entradas adquiridas depende de US-002 — Inicio y cierre de sesión y US-006 — Adquisición simulada de entradas.
-- US-008 — Gestión de entradas por administrador depende de US-002 — Inicio y cierre de sesión.
+- US-008 — Gestión de entradas por administrador depende de US-002 — Inicio y cierre de sesión y US-005 — Consulta de entradas disponibles.
 
 - US-010 — Reserva de un espacio depende de US-002 — Inicio y cierre de sesión y US-009 — Consulta y filtrado de espacios disponibles.
-- US-011 — Gestión de espacios depende de US-002 — Inicio y cierre de sesión.
+- US-011 — Gestión de espacios depende de US-002 — Inicio y cierre de sesión y US-009 — Consulta y filtrado de espacios disponibles.
 
 - US-013 — Adquisición de un servicio depende de US-002 — Inicio y cierre de sesión y US-012 — Consulta de servicios.
-- US-014 — Gestión de servicios depende de US-002 — Inicio y cierre de sesión.
+- US-014 — Gestión de servicios depende de US-002 — Inicio y cierre de sesión y US-012 — Consulta de servicios.
 
 - US-016 — Gestión de proveedores depende de US-002 — Inicio y cierre de sesión y está relacionada funcionalmente con US-015 — Consulta de información de proveedores.
 
@@ -101,3 +101,7 @@ flowchart TD
     US017 --> US018
 
     US002 --> US019
+
+    US005 --> US008
+    US009 --> US011
+    US012 --> US014
