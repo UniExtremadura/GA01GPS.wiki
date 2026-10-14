@@ -8,8 +8,8 @@ En esta página recogemos las principales decisiones que hemos ido tomando duran
 | D-02 | Organizar el trabajo en cuatro sprints de una semana | Al principio planteamos una planificación de seis semanas, pero después de revisar las estimaciones y la distribución de las tareas decidimos trabajar con cuatro sprints. | 11/10/2026 |
 | D-03 | Modificar la distribución inicial de las entregas | Inicialmente habíamos planteado tres releases de dos semanas. Finalmente, hemos organizado las historias de usuario en cuatro sprints, teniendo en cuenta su prioridad y las dependencias entre ellas. | 11/10/2026 |
 | D-04 | Priorizar las historias de usuario con MoSCoW | Nos permite diferenciar los requisitos más importantes de aquellos que pueden dejarse para más adelante si no disponemos de tiempo suficiente. | 11/10/2026 |
-| D-05 | Revisar las estimaciones de las historias de usuario | Después de comparar las estimaciones individuales y realizar la revisión de planificación, ajustamos el esfuerzo total de 135 a 115 horas. | 11/10/2026 |
-| D-06 | Estimar la disponibilidad del equipo | Para realizar la planificación hemos considerado 6,25 horas semanales por persona. Esto supone 31,25 horas semanales entre los cinco integrantes y 125 horas en total. | 11/10/2026 |
+| D-05 | Revisar las estimaciones de las historias de usuario | Después de comparar las estimaciones individuales y realizar la revisión de planificación, ajustamos el esfuerzo total de 135 a 115 horas, ya que nos dimos cuenta de que podríamos reutilizar las distintas estructuras de las vistas. | 11/10/2026 |
+| D-06 | Estimar la disponibilidad del equipo | Para realizar la planificación hemos considerado 6,25 horas semanales por persona, ya que acordamos que el tiempo destinado a la realización del proyecto se haría en momentos donde pudiésemos estar la mayoría del grupo presente, esto da a una hora y quince minutos diarios. Esto supone 31,25 horas semanales entre los cinco integrantes y 125 horas en total. | 11/10/2026 |
 | D-07 | Revisar las dependencias entre requisitos | Durante la revisión detectamos que algunas historias necesitaban tener otras completadas previamente. Por eso añadimos dependencias a US-008, US-011, US-014 y US-016. | 11/10/2026 |
 | D-08 | Dejar un margen de tiempo en la planificación | Las historias de usuario suman 115 horas y la capacidad estimada del equipo es de 125 horas. Las 10 horas restantes sirven como margen ante posibles imprevistos, aunque el último sprint está bastante ajustado. | 11/10/2026 |
 | D-09 | Utilizar Excel para organizar la planificación | Hemos utilizado un Excel para reunir las historias de usuario, sus estimaciones, prioridades, responsables, sprints y dependencias. También hemos incluido la planificación inicial y un diagrama de Gantt para visualizar mejor el reparto del trabajo. | 11/10/2026 |
@@ -24,13 +24,11 @@ En esta página recogemos las principales decisiones que hemos ido tomando duran
 
 ## Resumen 
 
-Tras el traslado de la planificación a ProjectLibre en la cuarta semana, la línea base definitiva queda establecida con los siguientes parámetros:
+Después de pasar los datos a ProjectLibre en la cuarta semana, el proyecto queda organizado de la siguiente manera:
 
-* **Esfuerzo total comprometido:** 115 horas-persona (105 h de desarrollo de historias + 10 h de ceremonias de gestión), dejando 10 horas de margen respecto a la capacidad total del equipo (125 h).
-* **Reparto equitativo:** Cada integrante realiza exactamente **23 horas** a lo largo de las 4 semanas, sin superar nunca el tope de 6,25 horas por sprint ni solapar tareas en la misma franja horaria.
-* **Coste total del proyecto:** **3.795,00 €** (Javi López: 805 € | Alfonso Guillén: 690 € | Manuel Lorenzo: 920 € | Juan Antonio Jara: 805 € | Raúl Arias: 575 €).
-* **Principales riesgos identificados y mitigación:**
-  1. *Ocupación alta en el Sprint 4 (31 de 31,25 h disponibles):* Se revisará el avance al cierre del Sprint 3; en caso de retraso o imprevisto, la historia `US-018` (prioridad *Could*) actuaría como margen de alcance.
-  2. *Dependencia en el mismo sprint (`US-006 -> US-007` en `IT-003`):* Se ha mitigado dividiendo `US-006` entre tres integrantes en los primeros días del sprint para asegurar que `US-007` comience sin bloqueos.
-
-Toda la documentación, el libro Excel definitivo (`EXCEL_GPS_Semana4_Final.xlsx`) y los dos proyectos de ProjectLibre (`Subsonic_Semana4_por_Sprints.pod` y `Subsonic_Semana4_por_Epicas.pod`) se encuentran actualizados en la carpeta `organization/planning` del repositorio.
+* **Horas totales:** 115 horas en total (105 horas para desarrollar las historias de usuario y 10 horas para las reuniones de Scrum), por lo que nos siguen quedando 10 horas libres de margen sobre las 125 horas que tenemos disponibles.
+* **Reparto del trabajo:** Cada miembro del equipo hace exactamente **23 horas** repartidas en las 4 semanas, sin pasar nunca del límite de 6,25 horas a la semana ni tener dos tareas a la misma hora.
+* **Coste del proyecto:** **3.795 €** en total (Javi López: 805 € | Alfonso Guillén: 690 € | Manuel Lorenzo: 920 € | Juan Antonio Jara: 805 € | Raúl Arias: 575 €).
+* **Posibles problemas que hemos tenido en cuenta:**
+  1. *El Sprint 4 va muy justo de tiempo (31 de 31,25 horas disponibles):* Revisaremos cómo vamos al acabar el Sprint 3 y, si surge algún imprevisto, la historia `US-018` es de prioridad *Could*, por lo que podríamos recortar por ahí si hiciera falta.
+  2. *Historias que dependen unas de otras en la misma semana (`US-006` y `US-007` en el Sprint 3):* Lo hemos solucionado haciendo `US-006` entre tres personas los primeros días del sprint para que `US-007` pueda empezar justo después sin retrasarse.
