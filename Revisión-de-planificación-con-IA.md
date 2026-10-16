@@ -33,7 +33,7 @@ También revisamos el reparto de las historias entre los integrantes para que la
 
 La planificación actual queda organizada en seis iteraciones de una semana, con un esfuerzo estimado de 115 horas-persona para los 19 requisitos y una capacidad total de 187,5 horas-persona.
 
-Esto deja un margen de 72,5 horas-persona para posibles retrasos o imprevistos. Las reuniones de Scrum y las revisiones se realizan fuera de las horas destinadas al desarrollo de los requisitos.
+Esto deja un margen de 72,5 horas-persona para reuniones y revisiones y también para posibles retrasos o imprevistos. Las reuniones de Scrum y las revisiones se realizan fuera de las horas destinadas al desarrollo de los requisitos.
 
 El coste estimado de los requisitos es de 3.795 €, correspondiente a las 115 horas distribuidas entre los cinco integrantes según sus tarifas por hora.
 
