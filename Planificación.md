@@ -15,8 +15,7 @@ La capacidad acordada es de 6,25 horas semanales por integrante, destinadas excl
 
 El proyecto se ha organizado en seis iteraciones de una semana, por lo que cada integrante dispone de 37,5 horas y el equipo cuenta con una capacidad total de 187,5 horas.
 
-Los 19 requisitos tienen un esfuerzo estimado de 115 horas. Por tanto, quedan 72,5 horas de capacidad sin asignar que servirán como margen ante posibles imprevistos o retrasos.
-
+Los 19 requisitos tienen un esfuerzo estimado de 115 horas. Por tanto, quedan 72,5 horas de capacidad sin asignar que servirán para las reuniones o revisiones y también para posibles retrasos o imprevistos.
 Las reuniones de Scrum, revisiones y demás tareas de gestión se realizan fuera de este tiempo y no están incluidas en las 115 horas ni en la capacidad semanal de 6,25 horas por persona.
 
 ## Resumen de capacidad
