@@ -1,4 +1,4 @@
-Subsonic Software
+#Subsonic Software
 
 Subsonic Software es una empresa de desarrollo de software orientada a la creación de soluciones digitales para la gestión de eventos musicales, conciertos y festivales. Su propósito es facilitar la organización y gestión de este tipo de eventos mediante herramientas digitales que permitan centralizar diferentes procesos y mejorar la experiencia de sus usuarios.
 
