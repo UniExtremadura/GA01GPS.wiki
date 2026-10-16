@@ -1,4 +1,4 @@
-Alcance, exclusiones, supuestos y restricciones
+# Alcance, exclusiones, supuestos y restricciones
 
 En cuanto al alcance, el proyecto contempla:
 
@@ -27,13 +27,13 @@ En cuanto a los supuestos:
 - Los usuarios dispondrán de conexión a Internet y un navegador compatible.
 - La información necesaria sobre artistas, espacios y servicios estará disponible.
 - El alcance permanecerá estable salvo que el equipo apruebe una modificación.
-- Los integrantes dispondrán de la capacidad de trabajo acordada durante el proyecto.
+- Los integrantes dispondrán de las 6,25 horas semanales de trabajo acordadas durante el proyecto.
 
-En caunto a las restricciones:
+En cuanto a las restricciones:
 
-- El desarrollo se planificará para seis semanas.
+- El proyecto se planificará en seis semanas, divididas en seis iteraciones de una semana.
 - Se utilizará Scrum como marco de referencia.
-- Las iteraciones serán semanales.
-- Se realizarán tres releases de dos semanas.
-- El proyecto estará limitado por la capacidad disponible del equipo.
+- Se realizarán tres releases de dos semanas, agrupando dos iteraciones en cada una.
+- La capacidad máxima del equipo será de 187,5 horas, repartidas entre los cinco integrantes durante las seis semanas.
+- El esfuerzo estimado para los 19 requisitos será de 115 horas, sin incluir reuniones ni tareas de gestión.
 - No se utilizarán datos personales o bancarios reales.
