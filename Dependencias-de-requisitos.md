@@ -1,8 +1,8 @@
-DEPENDENCIAS DE REQUISITOS
+# Dependencias de requisitos
 
 En esta página se recogen las principales dependencias existentes entre los requisitos definidos para Subsonic Festival.
 
-Las dependencias permiten identificar qué funcionalidades necesitan de otras para poder desarrollarse o utilizarse correctamente. Se han considerado dependencias funcionales y técnicas entre las historias de usuario del catálogo.
+Las dependencias permiten identificar qué funcionalidades necesitan de otras para poder desarrollarse o utilizarse correctamente. Se han considerado dependencias funcionales y técnicas entre las historias de usuario del catálogo, teniendo en cuenta su distribución en las seis iteraciones.
 
 ## Dependencias funcionales
 
@@ -20,7 +20,7 @@ Las dependencias permiten identificar qué funcionalidades necesitan de otras pa
 - US-013 — Adquisición de un servicio depende de US-002 — Inicio y cierre de sesión y US-012 — Consulta de servicios.
 - US-014 — Gestión de servicios depende de US-002 — Inicio y cierre de sesión y US-012 — Consulta de servicios.
 
-- US-016 — Gestión de proveedores depende de US-002 — Inicio y cierre de sesión y está relacionada funcionalmente con US-015 — Consulta de información de proveedores.
+- US-016 — Gestión de proveedores depende de US-002 — Inicio y cierre de sesión y US-015 — Consulta de información de proveedores.
 
 - US-018 — Adquisición simulada y gestión de merchandising depende de US-002 — Inicio y cierre de sesión y US-017 — Consulta de productos de merchandising.
 
@@ -42,9 +42,15 @@ No se han identificado dependencias externas obligatorias para las funcionalidad
 
 Subsonic Festival no depende de pasarelas de pago reales, sistemas bancarios, plataformas comerciales externas de venta de entradas ni otros servicios externos para completar las funcionalidades incluidas en el alcance de esta práctica.
 
+## Comprobación de las dependencias en la planificación
+
+En el Excel hemos incluido una hoja denominada "Dependencias", en la que se comprueba la iteración asignada a cada historia de usuario y a sus predecesoras.
+
+Tras distribuir los requisitos entre las seis iteraciones (IT-001 a IT-006), hemos comprobado que las 22 relaciones registradas respetan el orden de ejecución previsto.
+
 ## Diagrama de dependencias
 
-El siguiente diagrama representa las principales dependencias entre las historias de usuario del catálogo.
+El siguiente diagrama representa las principales dependencias entre las historias de usuario del catálogo. Las flechas indican qué historia debe desarrollarse antes que otra.
 
 ```mermaid
 flowchart TD
@@ -82,17 +88,24 @@ flowchart TD
 
     US002 --> US006
     US005 --> US006
+
     US002 --> US007
     US006 --> US007
+
     US002 --> US008
+    US005 --> US008
 
     US002 --> US010
     US009 --> US010
+
     US002 --> US011
+    US009 --> US011
 
     US002 --> US013
     US012 --> US013
+
     US002 --> US014
+    US012 --> US014
 
     US002 --> US016
     US015 --> US016
@@ -101,7 +114,4 @@ flowchart TD
     US017 --> US018
 
     US002 --> US019
-
-    US005 --> US008
-    US009 --> US011
-    US012 --> US014
+```
