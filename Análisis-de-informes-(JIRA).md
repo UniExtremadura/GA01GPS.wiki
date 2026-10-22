@@ -11,6 +11,10 @@ Nos hemos centrado principalmente en los gráficos de actividades por responsabl
 
 El informe de Jira muestra el siguiente número de actividades asignadas a cada integrante:
 
+
+<img width="428" height="357" alt="image" src="https://github.com/user-attachments/assets/3b10559f-aa3d-42c9-9727-18fbbaa3414c" />
+
+
 | Integrante | Actividades asignadas |
 |---|---:|
 | Alfonso | 8 |
@@ -101,4 +105,4 @@ Además, hemos comprobado que las únicas actividades sin responsable son las 7 
 Los informes de Jira nos han ayudado a visualizar el reparto del trabajo y comprobar que la estructura del proyecto coincide con la planificación que habíamos preparado anteriormente.
 
 
-<img width="428" height="357" alt="image" src="https://github.com/user-attachments/assets/805cd65f-2e6a-4d35-bf24-27a90564253f" />
+
