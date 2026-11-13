@@ -9,12 +9,12 @@ Para esta práctica hemos montado todo el flujo de trabajo usando el estándar *
 
 ## 2. Mis Historias de Usuario (Responsable principal)
 
-Me ha tocado encargarme de las historias asignadas directamente a mis ramas principales, abarcando tanto el desarrollo de la lógica como su integración:
+Me ha tocado encargarme de cuatro historias de Subsonic Festival, cada una en su propia rama (`feature/US-004`, `feature/US-007`, `feature/US-012` y `feature/US-018`), abarcando tanto el desarrollo de la lógica como su integración:
 
-* **US-007:** [Descripción de tu historia US-007, ej. Gestión y control de accesos]: Configurada como una de las bases principales del sistema para asegurar la correcta validación de perfiles y permisos dentro de la aplicación.
-* **US-004: Gestión de usuarios:** Me encargué de implementar el flujo completo de administración de usuarios, estructurando los permisos y la seguridad en las rutas del backend para bloquear el acceso a usuarios no autorizados.
-* **US-012:** [Descripción de tu historia US-012, ej. Módulo de operaciones o panel principal]: Desarrollada para agilizar las peticiones del sistema, integrando endpoints específicos y mejorando la respuesta del servidor ante las consultas de los clientes.
-* **US-018:** [Descripción de tu historia US-018, ej. Sistema de reportes o notificaciones]: Implementada para consolidar el registro de eventos y la comunicación interna de la plataforma, validando los datos antes de persistirlos en la base de datos.
+* **US-004 – Gestión de usuarios por administrador:** Implementé el flujo de administración de usuarios, estructurando los permisos y la seguridad en las rutas del backend para bloquear el acceso a usuarios no autorizados. Depende de US-002 (Inicio y cierre de sesión), porque solo un administrador autenticado puede acceder a esta gestión.
+* **US-007 – Consulta de entradas adquiridas:** Permite al usuario ver las entradas que ha adquirido. Depende de US-002 (Inicio y cierre de sesión), para identificar al usuario, y de US-006 (Adquisición simulada de entradas), que es la que genera los datos que se consultan.
+* **US-012 – Consulta de servicios:** Permite consultar los servicios disponibles del festival. Es la base de US-013 (Adquisición de un servicio) y US-014 (Gestión de servicios), que dependen de ella. Depende de US-002 (Inicio y cierre de sesión).
+* **US-018 – Adquisición simulada y gestión de merchandising:** Cubre la compra simulada de productos de merchandising y su gestión. Depende de US-002 (Inicio y cierre de sesión) y de US-017 (Consulta de productos de merchandising). Al ser una adquisición simulada, no usa pasarelas de pago reales.
 
 ## 3. Subtareas de apoyo a otros compañeros
 
