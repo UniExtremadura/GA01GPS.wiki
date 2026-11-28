@@ -232,6 +232,11 @@ En total, he realizado cinco Pull Requests en mi repositorio personal, utilizand
 
 <img width="1532" height="677" alt="image" src="https://github.com/user-attachments/assets/5d0027a8-b355-4fcf-ad12-260de9db2b54" />
 
+La siguiente imagen:
+
+<img width="1385" height="461" alt="image" src="https://github.com/user-attachments/assets/139dd791-7a6c-4346-859e-8f7510ff4b76" />
+
+
 
 Las cinco Pull Requests han superado las comprobaciones automáticas de GitHub Actions y SonarCloud.
 
