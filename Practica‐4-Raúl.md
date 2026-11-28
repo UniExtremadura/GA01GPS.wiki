@@ -274,6 +274,16 @@ Desde la pestaña Activity de SonarCloud se puede consultar el historial de los 
 <img width="1332" height="677" alt="image" src="https://github.com/user-attachments/assets/2f8a4e7d-01b5-4fcf-87c8-0fb9dded0846" />
 
 
+
+### Pruebas locales
+
+Para comprobar el funcionamiento de Servicios e Incidencias,
+ejecuté las pruebas correspondientes mediante pytest.
+
+El resultado fue de 32 pruebas superadas, ninguna fallida
+y una advertencia.
+
+
 ## 7. Conclusiones
 
 Esta práctica me ha servido para aprender a utilizar SonarCloud y a integrarlo con GitHub Actions.
