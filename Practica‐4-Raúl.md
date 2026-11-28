@@ -229,13 +229,13 @@ En total, he realizado cinco Pull Requests en mi repositorio personal, utilizand
 | [PR 4](https://github.com/rauularias/GA01GPS/pull/4) | Promesas en la carga de espacios | fix/promesas-carga-espacios | Superado |
 | [PR 5](https://github.com/rauularias/GA01GPS/pull/5) | Promesas en la carga de servicios | fix/promesas-servicios | Superado |
 
+Esta imagen muestra los pull request en git:
 
 <img width="1532" height="677" alt="image" src="https://github.com/user-attachments/assets/5d0027a8-b355-4fcf-ad12-260de9db2b54" />
 
-La siguiente imagen:
+La siguiente imagen muestra los pull request en SonarCloud:
 
 <img width="1385" height="461" alt="image" src="https://github.com/user-attachments/assets/139dd791-7a6c-4346-859e-8f7510ff4b76" />
-
 
 
 Las cinco Pull Requests han superado las comprobaciones automáticas de GitHub Actions y SonarCloud.
@@ -258,6 +258,11 @@ Una vez realizadas las correcciones, consulté nuevamente SonarCloud para compro
 | Calificación de mantenibilidad | A | A |
 | Duplicación de código | 0 % | 0 % |
 
+Esta es la captura del resultado fianl del análisis:
+
+<img width="1116" height="492" alt="image" src="https://github.com/user-attachments/assets/86b3dddf-8696-41ff-8c2b-3dd4acfc60de" />
+
+
 Al comparar ambos análisis se puede observar una mejora en los resultados de seguridad, fiabilidad y mantenibilidad.
 
 Estos valores corresponden al conjunto del código analizado y no deben atribuirse exclusivamente a mi trabajo individual, ya que el resto de los integrantes del grupo también ha trabajado en la resolución de incidencias.
@@ -266,7 +271,8 @@ En cuanto a mi aportación, he realizado cinco Pull Requests relacionadas con pr
 
 Desde la pestaña Activity de SonarCloud se puede consultar el historial de los análisis realizados y la evolución de las diferentes métricas.
 
-[Consultar la evolución en Activity](https://sonarcloud.io/project/activity?id=rauularias_GA01GPS)
+<img width="1332" height="677" alt="image" src="https://github.com/user-attachments/assets/2f8a4e7d-01b5-4fcf-87c8-0fb9dded0846" />
+
 
 ## 7. Conclusiones
 
