@@ -42,6 +42,10 @@ Los resultados iniciales fueron los siguientes:
 | Calificación de mantenibilidad | A |
 | Duplicación de código | 0 % |
 
+
+<img width="1497" height="662" alt="Captura de pantalla 2026-11-25 110339" src="https://github.com/user-attachments/assets/198fd023-3043-451e-b18c-e14d60f27059" />
+
+
 Desde el apartado Issues pude consultar las diferentes incidencias, los archivos afectados, su gravedad y las recomendaciones de SonarCloud para solucionarlas.
 
 A partir de este análisis, seleccioné problemas relacionados con la seguridad, la accesibilidad y la gestión de promesas en JavaScript.
