@@ -23,6 +23,9 @@ Con esta configuración, cada vez que se realiza un push a main o se crea o actu
 
 Los componentes que tenía asignados inicialmente eran Servicios e Incidencias. Durante la práctica también realicé algunas correcciones relacionadas con Espacios y con la configuración del propio workflow de GitHub Actions.
 
+<img width="1842" height="898" alt="image" src="https://github.com/user-attachments/assets/bee787c3-1f43-49bf-a767-4bb41ed8121d" />
+
+
 ## 3. Análisis inicial
 
 Una vez terminada la configuración, realicé un primer análisis mediante SonarCloud para conocer el estado del código antes de comenzar con las correcciones.
