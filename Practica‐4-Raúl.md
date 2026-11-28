@@ -229,6 +229,10 @@ En total, he realizado cinco Pull Requests en mi repositorio personal, utilizand
 | [PR 4](https://github.com/rauularias/GA01GPS/pull/4) | Promesas en la carga de espacios | fix/promesas-carga-espacios | Superado |
 | [PR 5](https://github.com/rauularias/GA01GPS/pull/5) | Promesas en la carga de servicios | fix/promesas-servicios | Superado |
 
+
+<img width="1532" height="677" alt="image" src="https://github.com/user-attachments/assets/5d0027a8-b355-4fcf-ad12-260de9db2b54" />
+
+
 Las cinco Pull Requests han superado las comprobaciones automáticas de GitHub Actions y SonarCloud.
 
 Durante este proceso tuve algún problema al crear las Pull Requests, ya que GitHub seleccionaba inicialmente el repositorio original del grupo como destino.
