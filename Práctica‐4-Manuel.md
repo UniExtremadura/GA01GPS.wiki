@@ -1,15 +1,50 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Práctica 4 — SonarCloud con GitHub Actions</span></h1><p><strong><span>Alumno:</span></strong><span> Manuel Lorenzo Mata</span><br><strong><span>Proyecto:</span></strong><span> GA01GPS</span></p><h2><span>1. Preparación del trabajo</span></h2><p><span>Revisé las incidencias detectadas por SonarCloud en los archivos relacionados con mis funcionalidades de consulta de espacios y disponibilidad de merchandising:</span></p><ul><li><code dir="ltr">view/espacios.html</code></li><li><code dir="ltr">view/espacios.js</code></li><li><code dir="ltr">view/merchandising.html</code></li><li><code dir="ltr">view/merchandising.js</code></li></ul><p><span>Las correcciones se realizaron editando los archivos desde GitHub y guardando los cambios mediante commits.</span></p><h2><span>2. Configuración de SonarCloud y GitHub Actions</span></h2><p><span>El proyecto utiliza SonarCloud para analizar la calidad del código y GitHub Actions para ejecutar el análisis. La configuración incluye el archivo </span><code dir="ltr">sonar-project.properties</code><span>, un workflow de análisis y el secreto </span><code dir="ltr">SONAR_TOKEN</code><span>.</span></p><p><span>Durante la configuración se encontraron dificultades al guardar el secreto y un error de autorización u organización no encontrada. Estos problemas afectan a la ejecución del análisis y deben distinguirse de las incidencias del código.</span></p><h2><span>3. Corrección de incidencias</span></h2><p><span>Realicé las siguientes correcciones:</span></p><div><div><div>
-Archivo | Problema detectado | Corrección realizada
--- | -- | --
-view/espacios.html | El encabezado del diálogo de detalle estaba vacío. | Añadí el texto inicial «Detalle del espacio» al elemento h2 con identificador detalle-titulo.
-view/espacios.js | La llamada a tramitarReserva(true) no gestionaba explícitamente el rechazo de su promesa. | Añadí un manejador .catch() que muestra un mensaje si falla la confirmación de la reserva.
-view/espacios.js | La llamada a cargarEspacios() desde el formulario no gestionaba explícitamente el rechazo de su promesa. | Añadí .catch() para informar del error y mostrar la opción de reintentar.
-view/espacios.js | La carga inicial y las recargas utilizaban llamadas asíncronas sin un manejador explícito en esos puntos. | Creé la función cargarEspaciosSeguro(), que gestiona el rechazo mediante .catch(), y la utilicé en la carga inicial, el restablecimiento de filtros y el botón de reintento.
-view/merchandising.html | El encabezado del diálogo de producto estaba vacío. | Añadí el texto inicial «Detalle del producto» al elemento h2 con identificador detail-name.
-view/merchandising.js | La llamada inicial a loadProducts() no gestionaba explícitamente el rechazo de su promesa. | Añadí .catch() para mostrar un mensaje de error y habilitar el botón de reintento.
+# Práctica 4 — SonarCloud con GitHub Actions
 
-</div></div></div><p><span>Los encabezados disponen ahora de contenido desde la carga del HTML. Se conservaron sus identificadores para que JavaScript pueda sustituir el texto inicial por el nombre del espacio o del producto.</span></p><p><span>En JavaScript se añadieron manejadores de rechazo para informar al usuario cuando una operación asíncrona falla.</span></p><h2><span>4. Comprobación y estado</span></h2><p><span>Los cambios quedaron guardados mediante commits. La comprobación final requiere revisar la ejecución de GitHub Actions correspondiente al último commit y confirmar en SonarCloud que los avisos corregidos han desaparecido.</span></p><p><span>También queda comprobar el funcionamiento del listado, los filtros y los detalles de espacios, así como la carga, búsqueda y detalle del catálogo de merchandising.</span></p><p><span>Por tanto, las modificaciones están realizadas, pero su validación final queda pendiente de confirmar.</span></p><h2><span>5. Dificultad encontrada y aprendizaje</span></h2><p><span>Después de guardar los cambios, no aparecía ninguna Pull Request. Esto permitió distinguir entre editar un archivo dentro de la carpeta </span><code dir="ltr">view</code><span> y trabajar en una rama: la carpeta determina la ubicación del archivo, mientras que la rama determina dónde se registra el commit.</span></p><p><span>Guardar un cambio no crea automáticamente una Pull Request. Si el commit se realiza directamente en </span><code dir="ltr">main</code><span>, el cambio queda incorporado en esa rama. Para integrar cambios mediante una Pull Request es necesario trabajar en una rama diferente y abrirla después.</span></p><!--EndFragment-->
-</body>
-</html>
+**Alumno:** Manuel Lorenzo Mata  
+**Proyecto:** GA01GPS
+
+## 1. Preparación del trabajo
+
+Revisé las incidencias detectadas por SonarCloud en las funcionalidades de consulta de espacios y disponibilidad de merchandising.
+
+Los archivos sobre los que trabajé fueron `view/espacios.html`, `view/espacios.js`, `view/merchandising.html` y `view/merchandising.js`. Realicé las modificaciones desde el editor de GitHub y guardé las correcciones mediante commits.
+
+## 2. SonarCloud y GitHub Actions
+
+El proyecto dispone de configuración de análisis mediante `sonar-project.properties` y GitHub Actions. La autenticación con SonarCloud utiliza el secreto `SONAR_TOKEN`.
+
+Utilicé el listado de incidencias de SonarCloud para localizar los archivos y las líneas afectadas. Las correcciones se centraron en dos tipos de problemas: encabezados HTML vacíos y llamadas asíncronas sin gestión explícita del rechazo de sus promesas.
+
+## 3. Corrección de incidencias
+
+| Archivo | Incidencia | Corrección |
+| --- | --- | --- |
+| `view/espacios.html` | Encabezado vacío en el detalle del espacio. | Añadí «Detalle del espacio» al encabezado `h2` con identificador `detalle-titulo`. |
+| `view/espacios.js` | Promesa sin gestión explícita del rechazo al confirmar una reserva. | Añadí `.catch()` a `tramitarReserva(true)` para mostrar un mensaje de error si falla la operación. |
+| `view/espacios.js` | Promesa sin gestión explícita del rechazo al consultar espacios desde el formulario. | Añadí `.catch()` a `cargarEspacios()` para informar del fallo y mostrar la opción de reintentar. |
+| `view/espacios.js` | Llamadas asíncronas en la carga inicial, el restablecimiento de filtros y el reintento. | Creé `cargarEspaciosSeguro()`, que incorpora un manejador `.catch()`, y la utilicé en esos puntos. |
+| `view/merchandising.html` | Encabezado vacío en el detalle del producto. | Añadí «Detalle del producto» al encabezado `h2` con identificador `detail-name`. |
+| `view/merchandising.js` | Promesa sin gestión explícita del rechazo en la carga inicial del catálogo. | Añadí `.catch()` a `loadProducts()` para mostrar un mensaje de error y habilitar el reintento. |
+
+Los textos iniciales de los encabezados permiten que tengan contenido accesible desde la carga del HTML. Conservé sus identificadores para que JavaScript siga actualizándolos con el nombre del espacio o del producto seleccionado.
+
+En JavaScript, los manejadores `.catch()` gestionan posibles rechazos de las promesas y muestran información al usuario cuando falla una operación.
+
+## 4. Registro de los cambios
+
+Las modificaciones se guardaron con los siguientes mensajes de commit:
+
+- `Corrige encabezado vacío en el detalle de espacios`
+- `Gestiona errores de la promesa al confirmar una reserva`
+- `Gestiona errores al cargar espacios desde el formulario`
+- `Gestiona errores en la carga inicial y recarga de espacios`
+- `Corrige encabezado vacío en el detalle de merchandising`
+- `Gestiona errores en la carga inicial del catálogo`
+
+## 5. Comprobación y dificultades encontradas
+
+Las correcciones quedaron guardadas mediante commits. Queda pendiente confirmar que el análisis del último commit se ejecuta correctamente y que las incidencias correspondientes desaparecen de SonarCloud.
+
+Durante el trabajo surgió una duda porque no aparecían Pull Requests después de guardar los cambios. Se aclaró que un commit no crea automáticamente una Pull Request: esta requiere una rama de origen y una rama de destino.
+
+Al contrastar posteriormente las correcciones del equipo, se detectaron coincidencias con cambios realizados por otros compañeros en espacios y merchandising. La comprobación final debe realizarse sobre la versión integrada que se vaya a entregar.
