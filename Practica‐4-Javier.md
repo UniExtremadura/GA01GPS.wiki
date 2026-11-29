@@ -8,6 +8,9 @@
 
 Trabajé en mi fork personal de `GA01GPS` para realizar la práctica sin modificar directamente el repositorio compartido del grupo. Antes de corregir las incidencias, comprobé que las ramas y las Pull Requests apuntaran a `haberiiu/GA01GPS`.
 
+<img width="632" height="232" alt="image" src="https://github.com/user-attachments/assets/6527e1da-e7bd-4619-b05c-97b43f703443" />
+
+
 ## 2. Configuración de SonarCloud y GitHub Actions
 
 Creé el proyecto `haberiiu_GA01GPS` en SonarCloud. Desactivé el análisis automático y configuré el análisis mediante GitHub Actions. El token de SonarCloud se guardó en GitHub como secreto `SONAR_TOKEN`.
