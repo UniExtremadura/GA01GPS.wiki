@@ -105,5 +105,4 @@ Tras el último merge, el análisis de `main` pasó de **24 a 19 incidencias**. 
 
 ## Problemas encontrados
 
-- **Token en un fichero:** el valor del token acabó por error en `sonar-project.properties`. Se revocó y se generó uno nuevo.
 - **PR en el repositorio equivocado:** una PR se fusionó por error en el repositorio del grupo en vez de en el fork, porque GitHub propone por defecto el repositorio original como base. Se deshizo con **Revert** y se repitió en el fork. A partir de ahí, las PRs se abrieron con el enlace `https://github.com/juaantt123/GA01GPS/compare/main...<rama>`.
