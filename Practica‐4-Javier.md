@@ -36,6 +36,10 @@ Aqui pongo las incidencias en status 'fixed' en el proyecto sonar:
 
 Revisé la ejecución del flujo en la pestaña **Actions** de mi fork y las incidencias correspondientes en SonarCloud después de integrar los cambios. Las correcciones se hicieron en mi fork para poder comprobar el análisis de `main`.
 
+Estas son las pull request vistas desde github:
+<img width="1345" height="442" alt="image" src="https://github.com/user-attachments/assets/3fe31543-9bd6-406e-b5fd-257eb2b3360c" />
+
+
 ## 5. Problema encontrado y solución
 
 Al principio se abrió y fusionó por error una Pull Request en el repositorio compartido del grupo, debido a que GitHub había seleccionado ese repositorio como destino. El cambio se revirtió allí y se volvió a realizar en mi fork. Después comprobé el repositorio de destino antes de crear las siguientes Pull Requests.
