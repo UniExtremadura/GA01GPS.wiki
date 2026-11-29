@@ -32,19 +32,52 @@ En JavaScript, los manejadores `.catch()` gestionan posibles rechazos de las pro
 
 ## 4. Registro de los cambios
 
-Las modificaciones se guardaron con los siguientes mensajes de commit:
+Las correcciones y la configuración de los tests quedaron registradas mediante commits en mi fork personal.
 
-- `Corrige encabezado vacío en el detalle de espacios`
-- `Gestiona errores de la promesa al confirmar una reserva`
-- `Gestiona errores al cargar espacios desde el formulario`
-- `Gestiona errores en la carga inicial y recarga de espacios`
-- `Corrige encabezado vacío en el detalle de merchandising`
-- `Gestiona errores en la carga inicial del catálogo`
+El historial puede consultarse en:
+https://github.com/pinuspinacus/GA01GPS/commits/main/
 
-## 5. Comprobación y dificultades encontradas
+## 5. Tests y cobertura
 
-Las correcciones quedaron guardadas mediante commits. Queda pendiente confirmar que el análisis del último commit se ejecuta correctamente y que las incidencias correspondientes desaparecen de SonarCloud.
+Para comprobar las funcionalidades modificadas, incorporé diez tests automatizados de JavaScript en `tests-js/frontend.test.cjs`, utilizando el ejecutor de tests de Node.js y jsdom.
 
-Durante el trabajo surgió una duda porque no aparecían Pull Requests después de guardar los cambios. Se aclaró que un commit no crea automáticamente una Pull Request: esta requiere una rama de origen y una rama de destino.
+Los tests comprueban:
 
-Al contrastar posteriormente las correcciones del equipo, se detectaron coincidencias con cambios realizados por otros compañeros en espacios y merchandising. La comprobación final debe realizarse sobre la versión integrada que se vaya a entregar.
+- La carga, los filtros, el detalle y el reintento de espacios.
+- La consulta de disponibilidad y confirmación de reservas.
+- La carga, búsqueda y detalle de merchandising.
+- Los productos agotados o con disponibilidad sin confirmar.
+- La presentación de mensajes de error ante fallos de red o de interfaz.
+
+Añadí `package.json` y `package-lock.json` con las dependencias y los comandos de ejecución. Utilicé c8 para generar el informe `coverage/lcov.info`.
+
+Configuré `sonar-project.properties` para importar ese informe y actualicé `.github/workflows/sonar.yml` para instalar las dependencias y ejecutar los tests antes del análisis.
+
+## 6. Resultado final
+
+La ejecución final de GitHub Actions terminó correctamente. SonarCloud analizó el commit `7b8e3eb5` y mostró los siguientes resultados:
+
+| Indicador | Resultado |
+| --- | --- |
+| Quality Gate | Passed |
+| Cobertura del código nuevo | 100 % |
+| Líneas nuevas a cubrir | 29 |
+| Incidencias nuevas | 0 |
+| Tests automatizados | 10 superados |
+
+El fallo anterior del Quality Gate se debía a una cobertura del código nuevo del 0 %, inferior al 80 % requerido. Tras incorporar los tests y enviar el informe de cobertura, el proyecto superó ese umbral.
+
+Estos resultados corresponden al código nuevo. La reducción de las incidencias originales debe contrastarse con el análisis inicial y el historial de Activity.
+
+## 7. Dificultades encontradas
+
+Inicialmente, el archivo `frontend.test.cjs` se subió a la raíz del repositorio, mientras que el comando de tests esperaba encontrarlo dentro de `tests-js`. Esto provocó un fallo en GitHub Actions.
+
+Lo resolví moviendo el archivo a `tests-js/frontend.test.cjs`. La siguiente ejecución completó los tests y el análisis correctamente.
+
+Las correcciones se guardaron mediante commits directos. Este registro no acredita las cinco Pull Requests fusionadas que solicita la guía, por lo que esa parte del proceso debe comprobarse por separado.
+
+## 8. Enlaces
+
+- Repositorio personal: https://github.com/pinuspinacus/GA01GPS
+- Proyecto SonarCloud: https://sonarcloud.io/project/overview?id=pinuspinacus_GA01GPS
