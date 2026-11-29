@@ -30,11 +30,19 @@ Los textos iniciales de los encabezados permiten que tengan contenido accesible 
 
 En JavaScript, los manejadores `.catch()` gestionan posibles rechazos de las promesas y muestran información al usuario cuando falla una operación.
 
-## 4. Registro de los cambios
+## 4. Registro de los cambios y Pull Requests
 
-Las correcciones y la configuración de los tests quedaron registradas mediante commits en mi fork personal.
+Las primeras correcciones de espacios y merchandising se guardaron mediante commits directos. Posteriormente realicé cinco Pull Requests con correcciones adicionales, cada una vinculada a sus incidencias de SonarCloud y fusionada en main de mi fork.
 
-El historial puede consultarse en:
+| Pull Request | Archivo | Corrección |
+| --- | --- | --- |
+| [#1](https://github.com/pinuspinacus/GA01GPS/pull/1) | `view/admin-espacios.html` | Añadí contenido al encabezado del detalle del espacio. |
+| [#2](https://github.com/pinuspinacus/GA01GPS/pull/2) | `view/servicios.html` | Añadí contenido al encabezado del detalle del servicio. |
+| [#3](https://github.com/pinuspinacus/GA01GPS/pull/3) | `view/perfil.html` | Añadí «Mi perfil» al encabezado vacío. |
+| [#4](https://github.com/pinuspinacus/GA01GPS/pull/4) | `view/admin-proveedores.html` | Asocié la etiqueta del nombre del proveedor con su campo mediante el atributo for. |
+| [#5](https://github.com/pinuspinacus/GA01GPS/pull/5) | `view/admin-proveedores.html` | Asocié las etiquetas de servicio, contacto y estado con sus controles. |
+
+El historial completo puede consultarse en:
 https://github.com/pinuspinacus/GA01GPS/commits/main/
 
 ## 5. Tests y cobertura
@@ -55,27 +63,33 @@ Configuré `sonar-project.properties` para importar ese informe y actualicé `.g
 
 ## 6. Resultado final
 
-La ejecución final de GitHub Actions terminó correctamente. SonarCloud analizó el commit `7b8e3eb5` y mostró los siguientes resultados:
+El análisis posterior a la última fusión corresponde al commit `e998009541a4e7e676062120187538d8deb736f4`.
 
 | Indicador | Resultado |
 | --- | --- |
+| GitHub Actions | Ejecución completada correctamente |
 | Quality Gate | Passed |
 | Cobertura del código nuevo | 100 % |
 | Líneas nuevas a cubrir | 29 |
 | Incidencias nuevas | 0 |
+| Incidencias registradas como corregidas | 18 |
+| Incidencias abiertas en el proyecto completo | 6 |
+| Pull Requests fusionadas | 5 |
 | Tests automatizados | 10 superados |
 
-El fallo anterior del Quality Gate se debía a una cobertura del código nuevo del 0 %, inferior al 80 % requerido. Tras incorporar los tests y enviar el informe de cobertura, el proyecto superó ese umbral.
+El historial de SonarCloud permite comprobar la evolución desde las 23 incidencias del análisis inicial hasta las 6 abiertas del análisis final. Durante este periodo también se detectó un aviso adicional en un test preexistente.
 
-Estos resultados corresponden al código nuevo. La reducción de las incidencias originales debe contrastarse con el análisis inicial y el historial de Activity.
+El fallo inicial del Quality Gate por falta de cobertura quedó resuelto al incorporar los tests y enviar el informe LCOV desde GitHub Actions.
+
+El 100 % de cobertura corresponde al código nuevo, no al proyecto completo.
 
 ## 7. Dificultades encontradas
 
-Inicialmente, el archivo `frontend.test.cjs` se subió a la raíz del repositorio, mientras que el comando de tests esperaba encontrarlo dentro de `tests-js`. Esto provocó un fallo en GitHub Actions.
+Inicialmente, `frontend.test.cjs` se subió a la raíz del repositorio, mientras que el comando de tests esperaba encontrarlo dentro de `tests-js`. Lo resolví moviéndolo a `tests-js/frontend.test.cjs`.
 
-Lo resolví moviendo el archivo a `tests-js/frontend.test.cjs`. La siguiente ejecución completó los tests y el análisis correctamente.
+Las primeras correcciones se guardaron directamente mediante commits. Para completar el proceso de trabajo solicitado, realicé después cinco correcciones adicionales mediante ramas y Pull Requests dirigidas a main de mi fork.
 
-Las correcciones se guardaron mediante commits directos. Este registro no acredita las cinco Pull Requests fusionadas que solicita la guía, por lo que esa parte del proceso debe comprobarse por separado.
+Finalmente comprobé que las cinco PRs estaban fusionadas, que GitHub Actions completaba los tests y el análisis, y que SonarCloud mostraba el Quality Gate superado.
 
 ## 8. Enlaces
 
