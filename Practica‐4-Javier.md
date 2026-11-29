@@ -28,6 +28,10 @@ Para cada incidencia preparé el cambio en una rama de corrección y lo integré
 
 Los textos de los encabezados ofrecen contenido accesible desde que se carga el HTML. En los archivos JavaScript, `void` indica que esas llamadas asíncronas se inician intencionadamente sin esperar su resultado en ese punto.
 
+Aqui pongo las incidencias en status 'fixed' en el proyecto sonar:
+<img width="861" height="730" alt="image" src="https://github.com/user-attachments/assets/f09a63bf-0000-4dbb-b146-e3dbe3cefb18" />
+
+
 ## 4. Comprobación
 
 Revisé la ejecución del flujo en la pestaña **Actions** de mi fork y las incidencias correspondientes en SonarCloud después de integrar los cambios. Las correcciones se hicieron en mi fork para poder comprobar el análisis de `main`.
